@@ -1,13 +1,13 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-19 18:30:27",
+    "last_run_utc": "2026-12-19 22:14:53",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9819.666955708159,
-    "equity": 10020.07
+    "cash": 9623.273616593995,
+    "equity": 10019.74
   },
   "prices": {
     "EUR/USD": {
@@ -23,16 +23,16 @@
       "timestamp_utc": "2026-12-18 21:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 46705.8515625,
-      "timestamp_utc": "2026-12-19 18:00:00+00:00"
+      "close": 47036.359375,
+      "timestamp_utc": "2026-12-19 22:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1537.93994141,
-      "timestamp_utc": "2026-12-19 18:00:00+00:00"
+      "close": 1555.56994629,
+      "timestamp_utc": "2026-12-19 22:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 60.16999817,
-      "timestamp_utc": "2026-12-19 18:00:00+00:00"
+      "close": 60.06999969,
+      "timestamp_utc": "2026-12-19 22:00:00+00:00"
     }
   },
   "signals": {
@@ -52,19 +52,19 @@
       "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
-      "signal": "WAIT",
-      "rsi": 44.37,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "BUY",
+      "rsi": 51.8,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "ETH/USD": {
       "signal": "WAIT",
-      "rsi": 37.63,
+      "rsi": 39.64,
       "reason": "Trend and momentum conditions do not align."
     },
     "SOL/USD": {
-      "signal": "BUY",
-      "rsi": 60.41,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "WAIT",
+      "rsi": 45.81,
+      "reason": "Trend and momentum conditions do not align."
     }
   },
   "positions": {
@@ -75,6 +75,14 @@
       "stop_loss": 59.41285651,
       "take_profit": 61.30571066,
       "opened_utc": "2026-12-19 18:30:27"
+    },
+    "BTC/USD": {
+      "entry_price": 47036.359375,
+      "units": 0.004175351615723622,
+      "cost": 196.39333911416318,
+      "stop_loss": 46601.04631696,
+      "take_profit": 47689.32896205,
+      "opened_utc": "2026-12-19 22:14:53"
     }
   },
   "trades": [
@@ -192,6 +200,15 @@
       "action": "PAPER BUY",
       "price": 60.16999817,
       "units": 3.33058621,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2026-12-19 22:14:56",
+      "asset": "BTC/USD",
+      "action": "PAPER BUY",
+      "price": 47036.359375,
+      "units": 0.00417535,
       "realized_pnl": 0.0,
       "reason": "Hourly strategy BUY signal"
     }
