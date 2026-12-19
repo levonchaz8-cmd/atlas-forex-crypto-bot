@@ -1,13 +1,13 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-19 00:37:26",
+    "last_run_utc": "2026-12-19 06:23:13",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9616.37356811233,
-    "equity": 10011.83
+    "cash": 9817.010038499304,
+    "equity": 10018.53
   },
   "prices": {
     "EUR/USD": {
@@ -23,16 +23,16 @@
       "timestamp_utc": "2026-12-18 21:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 46031.6796875,
-      "timestamp_utc": "2026-12-19 00:00:00+00:00"
+      "close": 46875.0390625,
+      "timestamp_utc": "2026-12-19 06:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1543.35998535,
-      "timestamp_utc": "2026-12-19 00:00:00+00:00"
+      "close": 1561.84997559,
+      "timestamp_utc": "2026-12-19 06:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 59.13999939,
-      "timestamp_utc": "2026-12-19 00:00:00+00:00"
+      "close": 60.06000137,
+      "timestamp_utc": "2026-12-19 06:00:00+00:00"
     }
   },
   "signals": {
@@ -48,22 +48,22 @@
     },
     "USD/JPY": {
       "signal": "WAIT",
-      "rsi": 78.26,
+      "rsi": 78.51,
       "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
       "signal": "WAIT",
-      "rsi": 71.53,
+      "rsi": 72.7,
       "reason": "Trend and momentum conditions do not align."
     },
     "ETH/USD": {
       "signal": "WAIT",
-      "rsi": 81.24,
+      "rsi": 74.93,
       "reason": "Trend and momentum conditions do not align."
     },
     "SOL/USD": {
       "signal": "WAIT",
-      "rsi": 76.77,
+      "rsi": 75.47,
       "reason": "Trend and momentum conditions do not align."
     }
   },
@@ -74,14 +74,6 @@
       "cost": 196.00462094815023,
       "stop_loss": 44623.86104911,
       "take_profit": 47042.90959821,
-      "opened_utc": "2026-12-18 20:35:20"
-    },
-    "SOL/USD": {
-      "entry_price": 57.5,
-      "units": 3.340600496159778,
-      "cost": 192.08452852918722,
-      "stop_loss": 56.21142905,
-      "take_profit": 59.43285642,
       "opened_utc": "2026-12-18 20:35:20"
     }
   },
@@ -174,6 +166,15 @@
       "price": 1543.35998535,
       "units": 0.13232925,
       "realized_pnl": 12.16,
+      "reason": "Take-profit checked at hourly scan"
+    },
+    {
+      "time_utc": "2026-12-19 06:23:14",
+      "asset": "SOL/USD",
+      "action": "CLOSE",
+      "price": 60.06000137,
+      "units": 3.3406005,
+      "realized_pnl": 8.55,
       "reason": "Take-profit checked at hourly scan"
     }
   ]
