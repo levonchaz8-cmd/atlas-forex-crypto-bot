@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-19 13:19:38",
+    "last_run_utc": "2026-12-19 18:30:27",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 10020.068322151183,
+    "cash": 9819.666955708159,
     "equity": 10020.07
   },
   "prices": {
@@ -23,16 +23,16 @@
       "timestamp_utc": "2026-12-18 21:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 47232.19140625,
-      "timestamp_utc": "2026-12-19 13:00:00+00:00"
+      "close": 46705.8515625,
+      "timestamp_utc": "2026-12-19 18:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1561.68994141,
-      "timestamp_utc": "2026-12-19 13:00:00+00:00"
+      "close": 1537.93994141,
+      "timestamp_utc": "2026-12-19 18:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 60.24000168,
-      "timestamp_utc": "2026-12-19 13:00:00+00:00"
+      "close": 60.16999817,
+      "timestamp_utc": "2026-12-19 18:00:00+00:00"
     }
   },
   "signals": {
@@ -48,26 +48,35 @@
     },
     "USD/JPY": {
       "signal": "WAIT",
-      "rsi": 78.26,
+      "rsi": 78.51,
       "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
       "signal": "WAIT",
-      "rsi": 80.05,
+      "rsi": 44.37,
       "reason": "Trend and momentum conditions do not align."
     },
     "ETH/USD": {
       "signal": "WAIT",
-      "rsi": 75.26,
+      "rsi": 37.63,
       "reason": "Trend and momentum conditions do not align."
     },
     "SOL/USD": {
-      "signal": "WAIT",
-      "rsi": 77.12,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "BUY",
+      "rsi": 60.41,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     }
   },
-  "positions": {},
+  "positions": {
+    "SOL/USD": {
+      "entry_price": 60.16999817,
+      "units": 3.3305862146916474,
+      "cost": 200.40136644302365,
+      "stop_loss": 59.41285651,
+      "take_profit": 61.30571066,
+      "opened_utc": "2026-12-19 18:30:27"
+    }
+  },
   "trades": [
     {
       "time_utc": "2026-12-16 15:27:27",
@@ -176,6 +185,15 @@
       "units": 0.00429915,
       "realized_pnl": 7.05,
       "reason": "Take-profit checked at hourly scan"
+    },
+    {
+      "time_utc": "2026-12-19 18:30:30",
+      "asset": "SOL/USD",
+      "action": "PAPER BUY",
+      "price": 60.16999817,
+      "units": 3.33058621,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
     }
   ]
 }
