@@ -1,13 +1,13 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-20 13:28:35",
+    "last_run_utc": "2026-12-20 18:31:53",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9430.808144262115,
-    "equity": 10023.68
+    "cash": 9619.989328071604,
+    "equity": 10014.6
   },
   "prices": {
     "EUR/USD": {
@@ -23,16 +23,16 @@
       "timestamp_utc": "2026-12-18 21:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 47175.05078125,
-      "timestamp_utc": "2026-12-20 13:00:00+00:00"
+      "close": 46689.5703125,
+      "timestamp_utc": "2026-12-20 18:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1569.35998535,
-      "timestamp_utc": "2026-12-20 13:00:00+00:00"
+      "close": 1542.57995605,
+      "timestamp_utc": "2026-12-20 18:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 61.08000183,
-      "timestamp_utc": "2026-12-20 13:00:00+00:00"
+      "close": 59.95000076,
+      "timestamp_utc": "2026-12-20 18:00:00+00:00"
     }
   },
   "signals": {
@@ -48,22 +48,22 @@
     },
     "USD/JPY": {
       "signal": "WAIT",
-      "rsi": 78.26,
+      "rsi": 78.51,
       "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
       "signal": "BUY",
-      "rsi": 53.37,
+      "rsi": 56.11,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "ETH/USD": {
-      "signal": "BUY",
-      "rsi": 55.68,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "WAIT",
+      "rsi": 49.47,
+      "reason": "Trend and momentum conditions do not align."
     },
     "SOL/USD": {
       "signal": "BUY",
-      "rsi": 63.4,
+      "rsi": 59.07,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     }
   },
@@ -83,14 +83,6 @@
       "stop_loss": 46601.04631696,
       "take_profit": 47689.32896205,
       "opened_utc": "2026-12-19 22:14:53"
-    },
-    "ETH/USD": {
-      "entry_price": 1569.35998535,
-      "units": 0.12263946712580166,
-      "cost": 192.4654723318799,
-      "stop_loss": 1547.85428292,
-      "take_profit": 1601.61853899,
-      "opened_utc": "2026-12-20 13:28:35"
     }
   },
   "trades": [
@@ -228,6 +220,15 @@
       "units": 0.12263947,
       "realized_pnl": 0.0,
       "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2026-12-20 18:31:55",
+      "asset": "ETH/USD",
+      "action": "CLOSE",
+      "price": 1542.57995605,
+      "units": 0.12263947,
+      "realized_pnl": -3.28,
+      "reason": "Stop-loss checked at hourly scan"
     }
   ]
 }
