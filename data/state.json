@@ -1,81 +1,73 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-23 02:30:29",
+    "last_run_utc": "2026-12-23 10:16:49",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9421.397582961446,
-    "equity": 10010.06
+    "cash": 9428.936471649155,
+    "equity": 10014.92
   },
   "prices": {
     "EUR/USD": {
-      "close": 1.06986201,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 1.06940436,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     },
     "GBP/USD": {
-      "close": 1.27859259,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 1.27715552,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     },
     "USD/JPY": {
-      "close": 161.63299561,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 161.76100159,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 46733.5390625,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 47260.41015625,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1507.27001953,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 1518.76000977,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 58.24000168,
-      "timestamp_utc": "2026-12-23 02:00:00+00:00"
+      "close": 59.11000061,
+      "timestamp_utc": "2026-12-23 10:00:00+00:00"
     }
   },
   "signals": {
     "EUR/USD": {
-      "signal": "WAIT",
-      "rsi": 45.24,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "SELL",
+      "rsi": 38.62,
+      "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     },
     "GBP/USD": {
-      "signal": "BUY",
-      "rsi": 52.62,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "SELL",
+      "rsi": 32.52,
+      "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     },
     "USD/JPY": {
-      "signal": "WAIT",
-      "rsi": 59.37,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "BUY",
+      "rsi": 59.49,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "BTC/USD": {
       "signal": "BUY",
-      "rsi": 61.42,
+      "rsi": 52.55,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "ETH/USD": {
       "signal": "WAIT",
-      "rsi": 60.82,
+      "rsi": 47.72,
       "reason": "Trend and momentum conditions do not align."
     },
     "SOL/USD": {
-      "signal": "BUY",
-      "rsi": 53.08,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "WAIT",
+      "rsi": 45.02,
+      "reason": "Trend and momentum conditions do not align."
     }
   },
   "positions": {
-    "GBP/USD": {
-      "entry_price": 1.27865791,
-      "units": 156.57150653759146,
-      "cost": 200.201395314908,
-      "stop_loss": 1.27581002,
-      "take_profit": 1.28292975,
-      "opened_utc": "2026-12-22 16:53:46"
-    },
     "BTC/USD": {
       "entry_price": 46733.5390625,
       "units": 0.004198213346227032,
@@ -91,6 +83,14 @@
       "stop_loss": 56.65000207,
       "take_profit": 60.62500109,
       "opened_utc": "2026-12-23 02:30:29"
+    },
+    "USD/JPY": {
+      "entry_price": 161.76100159,
+      "units": 1.1895776673004426,
+      "cost": 192.4272749316154,
+      "stop_loss": 161.58043126,
+      "take_profit": 162.03185708,
+      "opened_utc": "2026-12-23 10:16:49"
     }
   },
   "trades": [
@@ -298,6 +298,24 @@
       "action": "PAPER BUY",
       "price": 58.24000168,
       "units": 3.30139791,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2026-12-23 10:16:49",
+      "asset": "GBP/USD",
+      "action": "CLOSE",
+      "price": 1.27715552,
+      "units": 156.57150654,
+      "realized_pnl": -0.24,
+      "reason": "Strategy SELL signal"
+    },
+    {
+      "time_utc": "2026-12-23 10:16:50",
+      "asset": "USD/JPY",
+      "action": "PAPER BUY",
+      "price": 161.76100159,
+      "units": 1.18957767,
       "realized_pnl": 0.0,
       "reason": "Hourly strategy BUY signal"
     }
