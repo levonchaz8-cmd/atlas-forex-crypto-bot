@@ -1,13 +1,13 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-26 22:50:06",
+    "last_run_utc": "2026-12-27 02:38:58",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
     "cash": 9448.258027166967,
-    "equity": 10026.5
+    "equity": 10026.15
   },
   "prices": {
     "EUR/USD": {
@@ -23,16 +23,16 @@
       "timestamp_utc": "2026-12-25 08:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 49205.51953125,
-      "timestamp_utc": "2026-12-26 22:00:00+00:00"
+      "close": 49115.7109375,
+      "timestamp_utc": "2026-12-27 02:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1573.81005859,
-      "timestamp_utc": "2026-12-26 22:00:00+00:00"
+      "close": 1574.56005859,
+      "timestamp_utc": "2026-12-27 02:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 59.88999939,
-      "timestamp_utc": "2026-12-26 22:00:00+00:00"
+      "close": 59.54999924,
+      "timestamp_utc": "2026-12-27 02:00:00+00:00"
     }
   },
   "signals": {
@@ -52,18 +52,18 @@
       "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
-      "signal": "BUY",
-      "rsi": 52.7,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "WAIT",
+      "rsi": 45.44,
+      "reason": "Trend and momentum conditions do not align."
     },
     "ETH/USD": {
       "signal": "BUY",
-      "rsi": 56.89,
+      "rsi": 53.25,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "SOL/USD": {
       "signal": "SELL",
-      "rsi": 47.62,
+      "rsi": 39.27,
       "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     }
   },
