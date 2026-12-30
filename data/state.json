@@ -1,81 +1,73 @@
 {
   "meta": {
-    "last_run_utc": "2026-12-30 17:42:59",
+    "last_run_utc": "2026-12-30 23:42:03",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9432.154961837216,
-    "equity": 10021.5
+    "cash": 9636.961935048632,
+    "equity": 10032.99
   },
   "prices": {
     "EUR/USD": {
-      "close": 1.06033301,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 1.06010807,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     },
     "GBP/USD": {
-      "close": 1.27097094,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 1.27021229,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     },
     "USD/JPY": {
-      "close": 162.42900085,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 162.42500305,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 48505.80078125,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 49811.87890625,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1562.51000977,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 1585.86999512,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 59.09000015,
-      "timestamp_utc": "2026-12-30 17:00:00+00:00"
+      "close": 60.06000137,
+      "timestamp_utc": "2026-12-30 23:00:00+00:00"
     }
   },
   "signals": {
     "EUR/USD": {
       "signal": "SELL",
-      "rsi": 36.63,
+      "rsi": 41.38,
       "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     },
     "GBP/USD": {
       "signal": "SELL",
-      "rsi": 42.42,
+      "rsi": 47.58,
       "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     },
     "USD/JPY": {
       "signal": "SELL",
-      "rsi": 37.18,
+      "rsi": 47.9,
       "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     },
     "BTC/USD": {
       "signal": "BUY",
-      "rsi": 62.94,
+      "rsi": 67.8,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "ETH/USD": {
       "signal": "BUY",
-      "rsi": 63.78,
+      "rsi": 58.57,
       "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "SOL/USD": {
-      "signal": "BUY",
-      "rsi": 50.83,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "SELL",
+      "rsi": 48.41,
+      "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
     }
   },
   "positions": {
-    "BTC/USD": {
-      "entry_price": 48505.80078125,
-      "units": 0.004132082815170241,
-      "cost": 200.42998584427437,
-      "stop_loss": 47764.40792411,
-      "take_profit": 49617.89006696,
-      "opened_utc": "2026-12-30 17:42:59"
-    },
     "ETH/USD": {
       "entry_price": 1562.51000977,
       "units": 0.1257088817986529,
@@ -84,13 +76,13 @@
       "take_profit": 1603.29502651,
       "opened_utc": "2026-12-30 17:42:59"
     },
-    "SOL/USD": {
-      "entry_price": 59.09000015,
-      "units": 3.25762325124721,
-      "cost": 192.49295840484112,
-      "stop_loss": 58.01571492,
-      "take_profit": 60.701428,
-      "opened_utc": "2026-12-30 17:42:59"
+    "BTC/USD": {
+      "entry_price": 49811.87890625,
+      "units": 0.0039483090553995535,
+      "cost": 196.6726925520129,
+      "stop_loss": 48932.87555804,
+      "take_profit": 51130.38392857,
+      "opened_utc": "2026-12-30 23:42:03"
     }
   },
   "trades": [
@@ -460,6 +452,33 @@
       "action": "PAPER BUY",
       "price": 59.09000015,
       "units": 3.25762325,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2026-12-30 23:42:05",
+      "asset": "BTC/USD",
+      "action": "CLOSE",
+      "price": 49811.87890625,
+      "units": 0.00413208,
+      "realized_pnl": 5.4,
+      "reason": "Take-profit checked at hourly scan"
+    },
+    {
+      "time_utc": "2026-12-30 23:42:05",
+      "asset": "SOL/USD",
+      "action": "CLOSE",
+      "price": 60.06000137,
+      "units": 3.25762325,
+      "realized_pnl": 3.16,
+      "reason": "Strategy SELL signal"
+    },
+    {
+      "time_utc": "2026-12-30 23:42:05",
+      "asset": "BTC/USD",
+      "action": "PAPER BUY",
+      "price": 49811.87890625,
+      "units": 0.00394831,
       "realized_pnl": 0.0,
       "reason": "Hourly strategy BUY signal"
     }
