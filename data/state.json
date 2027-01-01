@@ -1,70 +1,70 @@
 {
   "meta": {
-    "last_run_utc": "2027-01-01 02:48:38",
+    "last_run_utc": "2027-01-01 11:16:45",
     "status": "completed",
     "schedule": "hourly",
     "warnings": []
   },
   "account": {
-    "cash": 9845.394837821854,
-    "equity": 10046.32
+    "cash": 9455.51720224411,
+    "equity": 10046.07
   },
   "prices": {
     "EUR/USD": {
-      "close": 1.05396283,
-      "timestamp_utc": "2026-12-31 22:00:00+00:00"
+      "close": 1.05518627,
+      "timestamp_utc": "2027-01-01 04:00:00+00:00"
     },
     "GBP/USD": {
-      "close": 1.26771629,
-      "timestamp_utc": "2026-12-31 22:00:00+00:00"
+      "close": 1.26668859,
+      "timestamp_utc": "2027-01-01 04:00:00+00:00"
     },
     "USD/JPY": {
-      "close": 162.75,
-      "timestamp_utc": "2026-12-31 22:00:00+00:00"
+      "close": 162.55000305,
+      "timestamp_utc": "2027-01-01 11:00:00+00:00"
     },
     "BTC/USD": {
-      "close": 49191.83984375,
-      "timestamp_utc": "2027-01-01 02:00:00+00:00"
+      "close": 49572.6015625,
+      "timestamp_utc": "2027-01-01 11:00:00+00:00"
     },
     "ETH/USD": {
-      "close": 1590.61999512,
-      "timestamp_utc": "2027-01-01 02:00:00+00:00"
+      "close": 1618.68994141,
+      "timestamp_utc": "2027-01-01 11:00:00+00:00"
     },
     "SOL/USD": {
-      "close": 59.90000153,
-      "timestamp_utc": "2027-01-01 02:00:00+00:00"
+      "close": 60.95000076,
+      "timestamp_utc": "2027-01-01 11:00:00+00:00"
     }
   },
   "signals": {
     "EUR/USD": {
       "signal": "WAIT",
-      "rsi": 26.19,
+      "rsi": 21.85,
       "reason": "Trend and momentum conditions do not align."
     },
     "GBP/USD": {
-      "signal": "SELL",
-      "rsi": 39.58,
-      "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
+      "signal": "WAIT",
+      "rsi": 20.84,
+      "reason": "Trend and momentum conditions do not align."
     },
     "USD/JPY": {
-      "signal": "BUY",
-      "rsi": 63.49,
-      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
+      "signal": "WAIT",
+      "rsi": 32.08,
+      "reason": "Trend and momentum conditions do not align."
     },
     "BTC/USD": {
-      "signal": "WAIT",
-      "rsi": 19.2,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "BUY",
+      "rsi": 57.63,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "ETH/USD": {
-      "signal": "WAIT",
-      "rsi": 29.0,
-      "reason": "Trend and momentum conditions do not align."
+      "signal": "BUY",
+      "rsi": 65.76,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     },
     "SOL/USD": {
-      "signal": "SELL",
-      "rsi": 39.16,
-      "reason": "EMA20 below EMA50 and RSI confirms downward momentum."
+      "signal": "BUY",
+      "rsi": 67.32,
+      "reason": "EMA20 above EMA50 and RSI confirms upward momentum."
     }
   },
   "positions": {
@@ -75,6 +75,22 @@
       "stop_loss": 162.52128165,
       "take_profit": 163.09307752,
       "opened_utc": "2027-01-01 02:48:38"
+    },
+    "BTC/USD": {
+      "entry_price": 49572.6015625,
+      "units": 0.0039721114194134054,
+      "cost": 196.90789675643708,
+      "stop_loss": 49179.19587054,
+      "take_profit": 50162.71010045,
+      "opened_utc": "2027-01-01 11:16:45"
+    },
+    "ETH/USD": {
+      "entry_price": 1618.68994141,
+      "units": 0.11921352810360782,
+      "cost": 192.96973882130834,
+      "stop_loss": 1600.66418457,
+      "take_profit": 1645.72857666,
+      "opened_utc": "2027-01-01 11:16:45"
     }
   },
   "trades": [
@@ -498,6 +514,24 @@
       "action": "PAPER BUY",
       "price": 162.75,
       "units": 1.23457097,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2027-01-01 11:16:46",
+      "asset": "BTC/USD",
+      "action": "PAPER BUY",
+      "price": 49572.6015625,
+      "units": 0.00397211,
+      "realized_pnl": 0.0,
+      "reason": "Hourly strategy BUY signal"
+    },
+    {
+      "time_utc": "2027-01-01 11:16:46",
+      "asset": "ETH/USD",
+      "action": "PAPER BUY",
+      "price": 1618.68994141,
+      "units": 0.11921353,
       "realized_pnl": 0.0,
       "reason": "Hourly strategy BUY signal"
     }
